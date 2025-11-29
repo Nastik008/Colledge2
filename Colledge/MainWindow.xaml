@@ -1,0 +1,36 @@
+﻿<Window x:Class="Colledge.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Colledge"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="5*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="3*"/>
+        </Grid.RowDefinitions>
+
+        <Rectangle Grid.RowSpan="2" Fill="Lavender"/>
+        <Rectangle Grid.Column="1" Fill="LightGreen"/>
+        <Image Source="images/OIP.webp"/>
+
+        <StackPanel VerticalAlignment="Center" Grid.Row="1"> 
+            <Button x:Name="Students" Content="Студенты" Click="Students_Click"/>
+            <Button x:Name="Groups" Content="Группы" Click="Groups_Click"/>
+            <Button x:Name="Settings" Content="Настройки" Click="Settings_Click"/>
+        </StackPanel>
+
+        <WrapPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Button x:Name="BackBtn" Content="назад" Click="BackBtn_Click"/>
+            <Button x:Name="ForwardBtn" Content="вперёд" Click="ForwardBtn_Click"/>
+        </WrapPanel>
+        <Frame NavigationUIVisibility="Hidden" x:Name="MainFame" Grid.Row="1" Grid.Column="1" Background="Beige"/>
+    </Grid>
+</Window>

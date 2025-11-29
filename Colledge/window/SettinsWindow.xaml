@@ -1,0 +1,14 @@
+﻿<Window x:Class="Colledge.window.SettinsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Colledge.window"
+        mc:Ignorable="d"
+        Title="SettinsWindow" Height="450" Width="800">
+    <StackPanel>
+        <Label x:Name="SettingsLbl" Content="{Binding ElementName=SettingsTextBox, Path=Text}" FontSize="{Binding ElementName=SettingsSlider, Path=Value}"/>
+        <TextBox x:Name="SettingsTextBox" />
+        <Slider x:Name="SettingsSlider" Minimum="0" Maximum="100"/>
+    </StackPanel>
+</Window>
